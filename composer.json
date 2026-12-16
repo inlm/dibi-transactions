@@ -13,14 +13,14 @@
 		{"type": "other", "url": "https://www.janpecha.cz/donate/"}
 	],
 	"require": {
-		"php": "8.0 - 8.4",
-		"dibi/dibi": "^5.0"
+		"php": "8.0 - 8.5",
+		"dibi/dibi": "~5.0.0 || ^5.1.1"
 	},
 	"autoload": {
 		"classmap": ["src/"]
 	},
 	"require-dev": {
-		"nette/tester": "^2.5",
+		"nette/tester": "^2.6",
 		"nette/utils": "^2.4 || ^3.0 || ^4.0",
 		"tracy/tracy": "^2.4"
 	}
